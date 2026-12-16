@@ -1,17 +1,32 @@
-# ContextPlay
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/contextplay-ai/.github/main/brand/lockup-reverse.svg">
+  <img src="https://raw.githubusercontent.com/contextplay-ai/.github/main/brand/lockup.svg" width="308" alt="ContextPlay">
+</picture>
 
-**What else changes when you edit one prompt?**
+# Change the context. Keep the code.
 
-Try one model call with its inputs. Then run the same edit from the beginning of the workflow and see how the answer changes downstream. ContextPlay keeps the release pinned while you compare the results.
+Test prompts and instructions at one model call or across an AI workflow. Compare the answers, refine the context and release the version you approve.
 
-[Start with the studio](https://github.com/contextplay-ai/contextplay#run-locally) · [Read the guides](https://github.com/contextplay-ai/contextplay-docs) · [Follow a tutorial](https://github.com/contextplay-ai/contextplay-tutorials)
+[Get started](https://contextplay-ai.github.io/contextplay/docs/#install) · [Try the demo](https://contextplay-ai.github.io/contextplay/#demo) · [Brand kit](https://contextplay-ai.github.io/contextplay/brand.html)
 
-## Try a workflow you already know
+<img src="https://raw.githubusercontent.com/contextplay-ai/.github/main/brand/replay.svg" width="680" alt="A writer cites the release note after a prompt edit. Replaying with a newly retrieved note also adds mobile support to the answer.">
+</div>
 
-[Explore 24 independent examples](https://github.com/contextplay-ai/contextplay-examples) in Python, LangGraph, LangChain, Deep Agents, Google ADK and CrewAI. Start with one prompt or trace a team using tools. The included workflows use synthetic responses and need no model key.
+## What changed the answer?
 
-## Build and measure
+A writer says a feature works offline. You need to know **where it works** and **which source supports it**. Change the writer’s instruction and replay that call with its saved context. Then run the workflow from the start. If the retriever finds a newer note, you can see exactly what the writer received on each run.
 
-- [Core and SDKs](https://github.com/contextplay-ai/contextplay) contain the local application, Rust decision engine, clients and integration tests.
-- [Benchmarks](https://github.com/contextplay-ai/contextplay-bench) show how to measure local collection, queues and placement.
-- [Repository guide](https://github.com/contextplay-ai/contextplay/blob/main/REPOSITORIES.md) explains where to contribute a change.
+## Choose where to start
+
+| I want to… | Open |
+| --- | --- |
+| Compare my first edit in the Playground | [Studio, CLI and SDKs](https://github.com/contextplay-ai/contextplay) |
+| Try a workflow in my own framework | [24 standalone examples](https://github.com/contextplay-ai/contextplay-examples) |
+| Trace a handoff between agents | [Step-by-step tutorials](https://github.com/contextplay-ai/contextplay-tutorials) |
+| Review a candidate, release it or roll it back | [Handbook and API guides](https://github.com/contextplay-ai/contextplay-docs) |
+| Measure collection, queues and recovery | [Local benchmarks](https://github.com/contextplay-ai/contextplay-bench) |
+
+The standalone examples run on synthetic data without a model key. Start with Python, LangGraph, LangChain, Deep Agents, Google ADK or CrewAI.
+
+[Contribute](https://github.com/contextplay-ai/.github/blob/main/CONTRIBUTING.md) · [Repository map](https://github.com/contextplay-ai/contextplay/blob/main/REPOSITORIES.md) · [Apache 2.0](https://github.com/contextplay-ai/contextplay/blob/main/LICENSE)
