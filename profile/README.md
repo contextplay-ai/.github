@@ -22,11 +22,11 @@ A writer says a feature works offline. You need to know **where it works** and *
 | I want to… | Open |
 | --- | --- |
 | Compare my first edit in the Playground | [Studio, CLI and SDKs](https://github.com/contextplay-ai/contextplay) |
-| Try a workflow in my own framework | [24 standalone examples](https://github.com/contextplay-ai/contextplay-examples) |
+| Build an example in my own framework | [Step-by-step examples](https://contextplay-ai.github.io/contextplay/docs/handbook/examples-index.html) |
 | Trace a handoff between agents | [Step-by-step tutorials](https://github.com/contextplay-ai/contextplay-tutorials) |
 | Review a candidate, release it or roll it back | [Handbook and API guides](https://github.com/contextplay-ai/contextplay-docs) |
 | Measure collection, queues and recovery | [Local benchmarks](https://github.com/contextplay-ai/contextplay-bench) |
 
-The standalone examples run on synthetic data without a model key. Start with Python, LangGraph, LangChain, Deep Agents, Google ADK or CrewAI.
+The step-by-step examples run on a real model with your own key: Claude or OpenAI with LangGraph, LangChain, Deep Agents, Google ADK and CrewAI, and Claude with plain Python and Node.js. No key yet? The [24 standalone scripts](https://github.com/contextplay-ai/contextplay-examples/blob/main/standalone.md) in the [examples repository](https://github.com/contextplay-ai/contextplay-examples) use scripted models and synthetic data.
 
 [Contribute](https://github.com/contextplay-ai/.github/blob/main/CONTRIBUTING.md) · [Repository map](https://github.com/contextplay-ai/contextplay/blob/main/REPOSITORIES.md) · [Apache 2.0](https://github.com/contextplay-ai/contextplay/blob/main/LICENSE)
